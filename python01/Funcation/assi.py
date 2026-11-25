@@ -172,28 +172,24 @@
 # b=int(input("enter your first number: "))
 # add(a,b)
 
-# a=int(input("enter your first number: "))
-# b=int(input("enter your first number: "))
-# print(a+b)
 
-# a=10
-# b=20
-# c=40
-# def add(a,b):
-#     c=a+b
-#     return c
+####(22)####
+# def calculate_stats():
+#     a=int(input("enter your first number: "))
+#     b=int(input("enter your first number: "))
+#     c=int(input("enter your first number: "))
+#     if a>b and a>c:
+#         return a
+#     elif b>a and b>c:
+#         return b
+#     else:
+#         print(a+b+c)
+#         return c
+# print(calculate_stats())  
 
-# def sub(a,b):
-#     return a-b
 
-# def mul(a,b):
-#     return a*b
-# result=mul(sub(add(a,b),c),a)
-# print(result)
+  
+    
 
-# def double(a):
-#     return a*2
-# def add(a):
-#     return a+5
-# result=add(double(10))
-# print(result)
+
+
