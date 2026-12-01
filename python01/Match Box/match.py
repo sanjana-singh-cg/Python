@@ -386,3 +386,10 @@
 #         print("Primium Membership")
 #     case _:
 #         print("Please Choose Correct Option!!!!")
+
+
+for i in range(1, 7):
+    print(i)
+    if i == 4:
+        break
+print("Finished")

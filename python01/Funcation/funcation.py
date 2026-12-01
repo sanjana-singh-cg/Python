@@ -178,6 +178,22 @@
 # print(counter())
 # print(counter())
 
+#########(RECURSION)##################################################
+#########################################################
+# add=0
+# def counter(n):
+#     global add
+#     add+=n
+#     if n==10:
+#         return add
+#     return counter(n+1)
+# print(counter(1))
 
-
-
+# def show(n):
+#     if n==0:
+#         print("end")
+#         return
+#     print("start",n)
+#     show(n-1)
+#     print("back",n)
+# show(2)

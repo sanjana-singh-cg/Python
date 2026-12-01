@@ -73,3 +73,9 @@
 
 # 12#
 
+# def outer(count):
+#     count+=1
+#     if count==5:
+#         return count
+#     return outer(4)
+# print(outer(1))

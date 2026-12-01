@@ -149,3 +149,89 @@
 #         else:
 #             print("  ",end="")
 #     print()
+
+# for i in range(2):
+#     for j in range(2):
+#         print("x")
+
+
+
+
+#####BREAK AND CONTINUE##########
+
+# str=input("enter your string: ")
+# count=0
+# n=len(str)
+# for i in range(n):
+#     if str[i]=="o":
+#        print("found")
+#     count+=1
+#     break
+# print(count)
+
+# for i in range(6):
+#     if i==4:
+#         break
+#     print(i)    
+
+
+# for i in range(1,10):
+#     if i==6:
+#         break
+#     print(i)
+
+# number=[10,20,30,40,50]
+# count=0
+# for i in range(len(number)):
+#     if number[i]==30:
+#         print("found")
+#         break
+#     print(count)
+
+# for i in range(1,100):
+#     if i%17==0:
+#         break
+#     print(i)
+
+# i=1
+# while i!=0:
+#     n=int(input("enter your number: "))
+#     if n==0:
+#         break
+#     print(n)
+#     i+=1
+
+# for i in range(1,20):
+#     if i%2==0:
+#         continue
+#     print(i)
+
+# n=[10,-2,30,-5,40,-8]
+# for i in n:
+#     if i<0:
+#         continue
+#     print(i)
+
+
+# i = 1
+# while i <= 5:
+#     if i == 3:
+#         i+=1
+#         continue
+#     print(i)
+#     i+=1
+
+
+# for  i in range(1,5):
+#     if i==2:
+#         pass
+#     elif i==3:
+#         continue
+#     elif i==4:
+#         break
+#     print(i)
+
+# n=int(input("enter your number: "))
+# for i in range(n):
+#     if n>0:
+#         print(n)
