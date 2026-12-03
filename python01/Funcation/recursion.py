@@ -126,6 +126,10 @@
 #     return fibo(n-1)+fibo(n-2)
 # print(fibo(n))
 
+
+
+
+# assignment 3
 # 1
 # mess="hello"
 # def repeat(n):
@@ -135,7 +139,7 @@
 #     return repeat(n-1)
 # print(repeat(3))
 
-# 2
+# # 2
 # n=int(input("enter your number: "))
 # def even(n):
 #     if n==0:
@@ -143,21 +147,21 @@
 #     if n%2==0:
 #         print(n)
 #     return even(n-1)
-# print(even(n))
+# # print(even(n))
 
 
-# 3
+# # 3
 # n=int(input("enter your number: "))
 # add=0
-# def even(n):
+# def odd(n):
 #     global add
 #     if n==0:
 #         return add
 #     if n%2!=0:
 #         add+=n
 #         print(n)
-#     return even(n-1)
-# print(even(n))
+#     return odd(n-1)
+# print(odd(n))
 
 
 
@@ -167,11 +171,37 @@
 # n=int(input("enter your number: "))
 # count=0
 # def first(n):
+#     global count
 #     if n==0:
 #         return count
-#     if n==5:
-#         count+=n
-#         print(n)
+#     if n%10==5:
+#         count+=1
 #     return first(n//10)
 # print(first(n))
+
+
+# 5
+# n=int(input("enter your number: "))
+# count=1
+# def first(n):
+#     if n==0:
+#         return count
+#     return n%10*first(n//10)
+# print(first(n))
+
+
+# 6
+# 7
+n=int(input("enter your number: "))
+t=int(input("enter your target: "))
+
+
+
+
+# n=input("enter your str: ")
+# def first(n,i,j):
+#     if n[i]==n[j]:
+#         return True
+#     return first(n,i+1,len(str)-1)
+# print(first(n,0,len(str)-1))
     
