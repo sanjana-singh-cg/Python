@@ -67,14 +67,14 @@
 # print(str1-str2)
 
 #15
-a = {1,2,3,4}
-b = {2,3,5}
-c = {3,4,6}
+# a = {1,2,3,4}
+# b = {2,3,5}
+# c = {3,4,6}
 
-d=a&b
-e=a&c
-f=b&c
-g=d|e|f
-h=d&e&f
-print(g,h)
-print(g-h)
+# d=a&b
+# e=a&c
+# f=b&c
+# g=d|e|f
+# h=d&e&f
+# print(g,h)
+# print(g-h)
