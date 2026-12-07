@@ -192,10 +192,37 @@
 
 # 6
 # 7
-n=int(input("enter your number: "))
-t=int(input("enter your target: "))
+# n=int(input("enter your number: "))
+# t=int(input("enter your target: "))
+# def num(n):
+#     if n%10==t:
+#         return True
+#     return num(n//10)
+# print(num(n))
 
 
+# 8
+# n=input("enter your string: ")
+# count=0
+# def string(n,i):
+#     if n==n[i]:
+#         count+=1
+#         return count
+#     return 
+
+
+
+# 9
+n=input("enter your string: ")
+count=0
+def check(n,i):
+    if n[i]==0:
+        return count
+    if n[i]=="aeiou":
+        count+=1
+        return
+    return check()
+print(check(n,7))
 
 
 # n=input("enter your str: ")
